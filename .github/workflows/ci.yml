@@ -1,0 +1,21 @@
+name: ELK CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate docker compose
+        run: docker compose config
+
+      - name: YAML lint
+        run: |
+          pip install yamllint
+          yamllint -d relaxed filebeat/ metricbeat/ kibana/ elasticsearch/ || true
