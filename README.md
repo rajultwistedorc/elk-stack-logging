@@ -37,3 +37,11 @@ MIT
 
 ### Elasticsearch
 ![Elasticsearch](screenshots/elasticsearch.png)
+
+## Live Screenshots
+
+### Kibana Dashboard
+![Kibana](screenshots/kibana.png)
+
+### Elasticsearch
+![Elasticsearch](screenshots/elasticsearch.png)
