@@ -29,3 +29,11 @@ open http://localhost:5601
 ## License
 
 MIT
+
+## Live Screenshots
+
+### Kibana Dashboard
+![Kibana](screenshots/kibana.png)
+
+### Elasticsearch
+![Elasticsearch](screenshots/elasticsearch.png)
